@@ -2,3 +2,4 @@
 
 - [CHANGELOG](https://github.com/hharek/confi/wiki/CHANGELOG)
 - [ROADMAP](https://github.com/hharek/confi/wiki/ROADMAP)
+- [INSTALL](https://github.com/hharek/confi/wiki/INSTALL)
