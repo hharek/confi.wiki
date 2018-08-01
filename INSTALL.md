@@ -1,17 +1,26 @@
-# Установка
 Библиотека не использует сторонние библиотеки достаточно компилятора Си.
+
+## Содержание
+- [Исходный код](#Получаем-исходный-код)
+- [Сборка через CMake](#Сборка-через-cmake)
+- [Сборка через GCC](#Сборка-через-gcc)
+- [Установка](#Установка)
+- [Использование](#Использование)
+
+## Получаем исходный код
+```
+$ git clone https://github.com/hharek/confi.git .
+```
 
 ## Сборка через CMake 
 Необходима версия CMake ***3.7*** и выше.
 ```
-$ git clone https://github.com/hharek/confi.git .
 $ cmake .
 $ make
 ```
 ## Сборка через GCC
 ```
-$ git clone https://github.com/hharek/confi.git .
-$ gcc -c -Wall -Werror -fpic confi.c
+$ gcc -c -fpic confi.c
 $ gcc -shared -o libconfi.so confi.o
 ```
 После сборки получим so-библиотеку ***libconfi.so***.
@@ -25,8 +34,9 @@ $ cp confi.h libconfi.so /opt/my_app
 ```
 # make install
 ```
-# Использование
+## Использование
 Необходимо подключить файл ***confi.h*** в своей программе и далее произвести сборку.
 ```
-$ gcc -Wall -o main main.c -lconfi
+$ gcc main.c -lconfi
+$ ./a.out
 ```
