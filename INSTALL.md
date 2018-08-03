@@ -4,6 +4,8 @@
 - [Исходный код](#Получаем-исходный-код)
 - [Сборка через CMake](#Сборка-через-cmake)
 - [Сборка через GCC](#Сборка-через-gcc)
+- [Сборка через G++](#Сборка-через-g)
+- [Сборка через Clang](#Сборка-через-clang)
 - [Установка](#Установка)
 - [Использование](#Использование)
 
@@ -18,11 +20,24 @@ $ git clone https://github.com/hharek/confi.git .
 $ cmake .
 $ make
 ```
+
 ## Сборка через GCC
 ```
 $ gcc -c -fpic confi.c
 $ gcc -shared -o libconfi.so confi.o
 ```
+
+## Сборка через G++
+```
+$ g++ -c -fpic confi.c
+$ g++ -shared -o libconfi.so confi.o
+```
+
+## Сборка через Clang
+```
+clang -shared -fpic confi.c -o libconfi.so
+```
+
 После сборки получим so-библиотеку ***libconfi.so***.
 
 ## Установка
